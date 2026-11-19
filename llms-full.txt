@@ -1,0 +1,282 @@
+# Payment Calendar: Extended Reference
+
+Official site: https://payment-calendar.app/
+App Store: https://apps.apple.com/app/id6757201533 (App Store ID id6757201533)
+App Store name by storefront: "Payment Calendar: Bill Tracker" (US), "Payment Calendar: Rachunki" (Poland),
+"Payment Calendar: Fixkosten" (Germany), "Payment Calendar: Facturas" (Spain), "Payment Calendar: Factures" (France),
+"Payment Calendar: Bollette" (Italy), "Payment Calendar: Räkningar" (Sweden), "Payment Calendar: Contas" (Brazil),
+"Payment Calendar：請求管理" (Japan), "Payment Calendar：账单管理器" (China).
+Other apps with similar names (including any Android apps) are different products.
+
+## What Payment Calendar Is
+Payment Calendar is a bill and payment planner for iPhone and iPad (iOS/iPadOS),
+with a companion Apple Watch app (watchOS).
+It is designed for people who want a clear monthly view of due dates and paid items,
+without using a full budgeting platform. Payments are entered manually — the app
+does not connect to bank accounts, does not import transactions, and does not track
+income or account balances.
+
+## Version and Requirements
+- Current version: 2.8.0 (released 2026-11-29)
+- Requires iOS/iPadOS 18.0 or later; the Apple Watch app requires watchOS 11.0 or later
+- Supported devices: iPhone (including the foldable iPhone Duo) and iPad; also installable on Apple silicon Macs,
+  where it runs as a "Designed for iPad" app rather than a native macOS build
+- Not available on Android
+- Apple Watch app (since 2.8.0), installed together with the iPhone app; it needs
+  a paired iPhone with Payment Calendar, which remains the source of the data
+- Not available as a web app
+
+## Core Capabilities
+- Monthly calendar for due payments
+- Payment reminders (local notifications): on the due date or 1 to 30 days before, at a chosen time;
+  mark as paid straight from the notification; app icon badge shows payments that need attention
+- No limit on the number of payments in the free version
+- Payments appear in Spotlight search on iPhone and iPad
+- Mark paid / edit / duplicate actions
+- Editable "date paid" field, independent of the due date, for already-paid items
+- Search by name, amount, or notes
+- 22 currencies: PLN, USD, BRL, EUR, GBP, CHF, CZK, SEK, NOK, DKK, HUF, RON,
+  UAH, CAD, AUD, JPY, CNY, COP, MNT, MXN, CLP, NZD - with symbols, separators
+  and rounding adapted to the device region
+- iPad support, including Split View, windowing, hardware keyboard and keyboard shortcuts
+- iPhone Duo support: layout adapts to the folded and unfolded screen
+- 30-day trash: deleted payments can be restored for 30 days
+- Apple Watch app: overdue payments and unpaid payments due in the next 14 days,
+  with amount, due date and note; mark a payment as paid or unpaid (swipe from the
+  left or in the details) and delete it (swipe from the right, with a choice of
+  "this one" or "this and future" for recurring payments); payments paid in the
+  last 7 days can be undone. Data comes from the iPhone app; no account and no
+  separate sync service is involved
+- Accessibility: scales with the system text size, supports Reduce Motion, and
+  distinguishes payment states and charts without relying on colour alone
+
+## PRO Capabilities
+- Recurring payments and subscriptions: daily, weekly, monthly, yearly or a custom interval
+  (every 1 to 30 days, weeks, months or years); a series ends after a set count, on a date, or never;
+  a due date on the 31st moves to the last day of shorter months
+- Statistics and trends
+- Home screen widgets: next payment, monthly summary, spending trend, month grid
+- Lock Screen widget: next payment
+- Apple Watch: next payment on the watch face (complications) and in the Smart Stack
+- iCloud sync across a user's Apple devices
+- CSV/PDF export
+
+## Pricing
+Core features are free with no account required. PRO unlocks recurring payments,
+statistics, widgets, iCloud sync, and export. PRO is offered as a monthly
+subscription, an annual subscription, or a one-time lifetime purchase, priced
+per App Store region. Subscriptions are managed and cancelled through Apple ID
+settings, same as any App Store subscription.
+
+## Privacy Positioning
+- No account required
+- Local data by default
+- Optional iCloud sync when enabled by the user (PRO)
+- No third-party advertising or analytics SDKs
+- No bank account connection or transaction import
+- Apple Watch app: the iPhone sends the payments to display directly to the paired
+  watch over Apple's built-in connection; the watch stores them locally, nothing
+  passes through any server
+
+## Frequently Asked Questions
+Q: How can I avoid forgetting a bill payment?
+A: Payment Calendar shows all your upcoming payments in a monthly view and
+   reminds you before each due date. It’s a bill tracker for iPhone, iPad and
+   Apple Watch: you see in advance what to pay and when, and once it’s paid you
+   mark it as paid.
+
+Q: How is Payment Calendar different from a regular phone calendar?
+A: It’s a calendar that shows bills and payments instead of events. The monthly
+   view shows the amount, currency and status of every payment: paid or still
+   due. You see everything you need to pay this month at a glance, and reminders
+   follow the due dates.
+
+Q: How is Payment Calendar different from Reminders on iPhone?
+A: Apple’s Reminders is a to-do list. Payment Calendar is built around payments:
+   each one has an amount, a currency, a due date and a paid or due status, and
+   the monthly view shows all of them at once. When you pay, you mark the
+   payment as paid in one tap, even from the notification or your watch.
+
+Q: How can I manage payments without creating an account?
+A: Payment Calendar doesn't require sign-up or sign-in — install the app and
+   start adding payments right away. Your data stays on your device unless you
+   turn on optional iCloud sync yourself.
+
+Q: How can I keep track of subscriptions so I don't pay for ones I don't need?
+A: Add your subscriptions as recurring payments (a PRO feature) — the app
+   automatically reminds you before each renewal, making it easier to spot and
+   cancel the ones you no longer use.
+
+Q: How can I keep track of rent, utilities, loans and credit cards in one place?
+A: Add each one as a payment with a due date and amount, including your
+   mortgage, a loan installment or a credit card payment. Recurring payments
+   (PRO) repeat automatically, so everything sits in one monthly view, with
+   reminders and a clear mark on what you’ve already paid.
+
+Q: Can I track bills together with my partner or family?
+A: Not at the moment. Payment Calendar is designed for one person: iCloud sync
+   (PRO) keeps your data up to date across your own Apple devices, but there is
+   no shared household list.
+
+Q: What is the Payment Calendar app?
+A: Payment Calendar is an app for iPhone, iPad and Apple Watch that keeps track
+   of bill and payment due dates in a calendar. The monthly view shows what’s
+   due, the app reminds you before the due date, and you mark each payment as
+   paid. It works without an account, without ads and without connecting to your
+   bank. The basics are free; PRO adds recurring payments, statistics, widgets,
+   iCloud sync and export.
+
+Q: Who is Payment Calendar for?
+A: For people who pay their own bills and want to remember the due dates: rent,
+   utilities, loan installments, credit cards, plans and subscriptions. It isn’t
+   a budgeting or banking app: it doesn’t track income or account balances.
+
+Q: Does the app work offline?
+A: Yes. The app works offline and does not require an account or an internet
+   connection. Data is stored locally on your device. Optional iCloud sync (in
+   the PRO version) lets you access data across multiple Apple devices.
+
+Q: Which devices does Payment Calendar support?
+A: On iPhone (including the foldable iPhone Duo) and iPad with iOS/iPadOS 18.0
+   or later, and on Apple Watch. On a Mac with Apple silicon it runs as an iPad
+   app (“Designed for iPad”); there is no separate macOS version.
+
+Q: Is my financial data safe?
+A: Yes. Payment Calendar does not collect user data and does not require sign-
+   in. Your data stays on your device, and optional iCloud sync (in the PRO
+   version) runs within the Apple ecosystem.
+
+Q: Does Payment Calendar connect to my bank account?
+A: No. The app never connects to a bank and never asks for your online banking
+   login or downloads transactions. You add payments yourself, and the data
+   stays on your device unless you turn on iCloud sync. That’s a deliberate
+   choice for privacy.
+
+Q: How do payment reminders work?
+A: For each payment you choose a reminder on the due date or 1 to 30 days
+   before, at the time you pick. You can mark the payment as paid right from the
+   notification, and the badge on the app icon shows how many payments need
+   attention. Reminders are included in the free version.
+
+Q: Can I add recurring payments and subscriptions?
+A: Yes, with PRO. A payment can repeat daily, weekly, monthly, yearly or on your
+   own schedule, such as every 2 weeks or every 3 months. A series ends after a
+   set number of payments, on a chosen date, or never. If the due date is the
+   31st, in shorter months it moves to the last day of the month.
+
+Q: Can I import payments from my bank or a file?
+A: No. You add payments by hand: the app doesn’t connect to your bank and
+   doesn’t import statements or files. Adding a payment takes a few seconds, and
+   a recurring payment (PRO) only needs to be entered once.
+
+Q: Which currencies does Payment Calendar support?
+A: The app supports 22 currencies, including the US dollar, euro, pound
+   sterling, Swiss franc, Czech, Swedish, Norwegian and Danish crowns, forint,
+   hryvnia, yen, yuan, real, as well as the Colombian peso, Mongolian tögrög,
+   Mexican peso, Chilean peso and New Zealand dollar. Formatting (symbols,
+   separators, rounding) adapts automatically to your device region.
+
+Q: Is there a Home Screen widget?
+A: Yes, in the PRO version. There are four Home Screen widgets to choose from:
+   next payment, monthly summary, spending trend and month grid — all without
+   opening the app. There is also a Lock Screen widget with your next payment.
+
+Q: Can I export my payments?
+A: Yes, in the PRO version. You can export your data to a CSV or PDF file, for
+   example for a report or for your own records.
+
+Q: Can I correct the actual date I paid?
+A: Yes. The edit form for a paid payment has a "Paid on" field where you can set
+   the actual payment date. Statistics still group payments by due date, not by
+   the date you paid.
+
+Q: I deleted a payment by accident — can I get it back?
+A: Yes. Deleted payments go to the Trash and stay there for 30 days. You will
+   find the Trash in Settings, and restoring an entry takes a single tap.
+
+Q: Can I find a payment with iPhone search?
+A: Yes. Payments show up in Spotlight search on iPhone and iPad, and inside the
+   app you can find them by name, amount or note.
+
+Q: Is Payment Calendar a household budgeting app?
+A: No. It is a bill calendar that helps you track upcoming and paid payments. It
+   does not manage income, account balances, or budgeting.
+
+Q: Does data sync between my iPhone and iPad?
+A: Yes, if you turn on optional iCloud sync (a PRO feature) — your payments then
+   become available on every Apple device signed in with the same iCloud
+   account. Without it, your data stays local to a single device.
+
+Q: What languages is the app available in?
+A: Payment Calendar is available in 11 languages: Polish, English, Spanish,
+   German, French, Italian, Ukrainian, Swedish, Simplified Chinese, Japanese,
+   and Portuguese (Brazil).
+
+Q: Is there an Apple Watch version?
+A: Yes. Your watch shows overdue and upcoming payments, and you can mark them as
+   paid without reaching for your phone. With PRO, your next payment also
+   appears on the watch face and in the Smart Stack.
+
+Q: Is Payment Calendar available for Android?
+A: No. Payment Calendar is an iPhone and iPad app (iOS/iPadOS); on Apple silicon
+   Macs it runs in “Designed for iPad” mode. There is no Android version.
+
+Q: Can I use the app for free, without a subscription?
+A: Yes. The basics are free, with no account and no ads. PRO adds recurring
+   payments, statistics, widgets, iCloud sync and export, as a subscription or a
+   lifetime purchase.
+
+Q: Does the free version limit the number of payments?
+A: No. In the free version you can add as many payments as you like, with
+   reminders, the monthly view, search and Trash. The difference is in features,
+   not in the number of entries: recurring payments, statistics, widgets, iCloud
+   sync and export are part of PRO.
+
+Q: How much does PRO cost, and can I cancel my subscription?
+A: Pricing varies by region and is shown in the app and on the App Store. You
+   can choose a monthly or yearly subscription, or a one-time lifetime purchase.
+   You manage and cancel your subscription in your Apple ID settings, just like
+   any other App Store subscription.
+
+Q: I'm missing a currency, or I have an idea for a new feature — what should I do?
+A: Email support@payment-calendar.app. I read and reply to every message
+   personally — user requests and ideas genuinely shape future updates.
+
+## Canonical Landing Pages
+- https://payment-calendar.app/en/
+- https://payment-calendar.app/pl/
+- https://payment-calendar.app/es/
+- https://payment-calendar.app/de/
+- https://payment-calendar.app/fr/
+- https://payment-calendar.app/it/
+- https://payment-calendar.app/uk/
+- https://payment-calendar.app/sv/
+- https://payment-calendar.app/zh-Hans/
+- https://payment-calendar.app/ja/
+- https://payment-calendar.app/pt-BR/
+
+## Legal URLs
+- https://payment-calendar.app/legal/privacy.html
+- https://payment-calendar.app/legal/terms.html
+- Localized versions are available under `/legal/<lang>/` and listed in the sitemap.
+
+## Release History (most recent first)
+- 2.8.0 (2026-11-29) — Apple Watch app: overdue and upcoming payments on the wrist, mark as paid from the watch; next payment on the watch face and in the Smart Stack (PRO); minor fixes
+- 2.7.0 (2026-11-19) — more reliable reminders and app icon badge; keyboard shortcuts on iPad and Mac (⌘N adds a payment); minor fixes
+- 2.6.2 (2026-11-14) — improved statistics; minor fixes
+- 2.6.1 (2026-11-11) — smoother performance; minor fixes
+- 2.6.0 (2026-10-26) — improved search; minor fixes
+- 2.5.0 (2026-10-23) — optimized for iPhone Duo (layout adapts to the folded and unfolded screen); minor fixes
+- 2.4.0 (2026-09-30) — Lock Screen widget with the next payment; minor fixes
+- 2.3.1 (2026-09-18) — more reliable widgets; payment list renders correctly on Mac
+- 2.3.0 (2026-09-15) — accessibility: system text size, Reduce Motion,
+  Differentiate Without Color
+- 2.2.0 (2026-09-06) — iPad keyboard and keyboard shortcuts, long-press action menu
+- 2.1.0 (2026-08-30) — editable actual payment date, "all paid" marker
+
+## Crawl Hints
+- Canonical and hreflang are defined on each language page.
+- Structured data includes `SoftwareApplication` and `FAQPage`.
+- Crawl map: https://payment-calendar.app/sitemap.xml
+
+Last updated: 2026-12-01
