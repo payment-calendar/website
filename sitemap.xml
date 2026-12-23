@@ -316,7 +316,7 @@
   </url>
   <url>
     <loc>https://payment-calendar.app/pt-BR/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="pl" href="https://payment-calendar.app/pl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://payment-calendar.app/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://payment-calendar.app/es/"/>
@@ -344,6 +344,10 @@
     <image:image><image:loc>https://payment-calendar.app/assets/images/iPadOS/PT-BR/lista-contas-boletos-vencimentos-ipad.jpg</image:loc></image:image>
     <image:image><image:loc>https://payment-calendar.app/assets/images/iPadOS/PT-BR/tendencia-gastos-assinaturas-pro-ipad.jpg</image:loc></image:image>
     <image:image><image:loc>https://payment-calendar.app/assets/images/iPadOS/PT-BR/widgets-proximo-pagamento-contas-pro-ipad.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://payment-calendar.app/pt-BR/como-nao-esquecer-de-pagar-contas/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://payment-calendar.app/legal/</loc>

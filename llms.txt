@@ -37,6 +37,10 @@ For privacy and legal claims, prefer the corresponding legal URLs.
 - [Japanese](https://payment-calendar.app/ja/)
 - [Portuguese (Brazil)](https://payment-calendar.app/pt-BR/)
 
+## Guides
+
+- [Como não esquecer de pagar contas e boletos](https://payment-calendar.app/pt-BR/como-nao-esquecer-de-pagar-contas/): Portuguese (Brazil) guide to late fees, due dates on weekends, and ways to remember bills (automatic debit, DDA, Serasa, reminders)
+
 ## Legal
 
 - [Privacy Policy](https://payment-calendar.app/legal/privacy.html): index of localized privacy policies
