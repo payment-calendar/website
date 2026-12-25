@@ -1,7 +1,7 @@
 {
   "name": "Payment Calendar",
   "short_name": "Payment Calendar",
-  "description": "Bill and payment planner for iPhone and iPad. No account, no tracking.",
+  "description": "Bill calendar for iPhone and iPad. No account, no tracking.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f1417",

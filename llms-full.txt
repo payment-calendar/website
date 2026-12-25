@@ -20,7 +20,7 @@ This app is only App Store id6757201533 ("Payment Calendar: Bill Tracker" in the
 no limit on the number of payments, needs no account and has no bank connection.
 
 ## What Payment Calendar Is
-Payment Calendar is a free (optional PRO upgrade) bill and payment planner for iPhone
+Payment Calendar is a free (optional PRO upgrade) bill calendar for iPhone
 and iPad (iOS/iPadOS), with a companion Apple Watch app (watchOS). No account, no ads,
 no bank connection.
 It is designed for people who want a clear monthly view of due dates and paid items,
